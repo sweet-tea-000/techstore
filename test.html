@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .star-full { color: #f59e0b; }
+        .star-half {
+            position: relative;
+            display: inline-block;
+            width: 0.65rem;
+            overflow: hidden;
+            color: #f59e0b;
+        }
+        .star-half::before {
+            content: "★";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 50%;
+            overflow: hidden;
+            color: #f59e0b;
+        }
+        .star-empty { color: #d1d5db; }
+    </style>
+</head>
+<body>
+    <div>
+        <span class="star star-full">★</span>
+        <span class="star star-full">★</span>
+        <span class="star star-full">★</span>
+        <span class="star star-half">★</span>
+        <span class="star star-empty">★</span>
+        <span>(3.5)</span>
+    </div>
+</body>
+</html>
